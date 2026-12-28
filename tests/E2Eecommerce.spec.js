@@ -5,12 +5,12 @@ const { test, expect } = require('@playwright/test');
  
 test('@Webst Client App login', async ({ page }) => {
    //js file- Login js, DashboardPage
-   const email = "testautomation@gmail.com";
+   const email = "automationtests2@gmail.com";
    const productName = 'ZARA COAT 3';
    const products = page.locator(".card-body");
    await page.goto("https://rahulshettyacademy.com/client");
    await page.getByPlaceholder("email@example.com").fill(email);
-   await page.getByPlaceholder("enter your passsword").fill("Test@08");
+   await page.getByPlaceholder("enter your passsword").fill("Test@#08");
    await page.getByRole('button',{name: "Login"}).click();
   // await page.waitForLoadState('networkidle');
    await page.locator(".card-body b").first().waitFor();
